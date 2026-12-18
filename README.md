@@ -6,7 +6,7 @@ cells, and optical / thermal modelling of nanostructures. Looking for remote res
 
 **Projects**
 - [ceramics-moisture-eis](https://github.com/liia-gabdulkhakova/ceramics-moisture-eis) — impedance of ceramic CO₂-sensor pellets
-  under CO₂ pressure cycling (my measurements in O. I. Solovyov's group): Kramers–Kronig validation, DRT, equivalent circuits.
+  that become conducting between sessions in CO₂ (my measurements in O. I. Solovyov's group): Kramers–Kronig validation, DRT, equivalent circuits.
 - [photothermal-nanoshells](https://github.com/liia-gabdulkhakova/photothermal-nanoshells) — gold nanoshells vs nanorods per gram
   of gold at 808 nm: Mie, DDA, Monte Carlo light transport, bioheat; preprint, [interactive model](https://liia-gabdulkhakova.github.io/photothermal-nanoshells/web/),
   DOI [10.5281/zenodo.24867706](https://doi.org/10.5281/zenodo.24867706).
